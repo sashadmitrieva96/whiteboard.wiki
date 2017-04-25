@@ -7,7 +7,7 @@ whiteboard is an easy-to-learn scripting language that compiles to Javascript, m
 
 * [Features](https://github.com/sashadmitrieva96/whiteboard/wiki/Features)
 
-* [Examples] (https://github.com/sashadmitrieva96/whiteboard/wiki/Examples)
+* [Examples](https://github.com/sashadmitrieva96/whiteboard/wiki/Examples)
 
 ## The Team
 * [Ryan Taus](https://github.com/RyTaus) 
