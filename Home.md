@@ -4,7 +4,8 @@ Welcome to the whiteboard wiki!
 ## Contents
 
 ## The Team
-[Ryan Taus](https://github.com/RyTaus)
+[Ryan Taus](https://github.com/RyTaus) 
+
 [Sasha Dmitrieva](https://github.com/sashadmitrieva96)
 [Zachary Fitzpatrick](https://github.com/PokeADotProductions)
 [Kevin Metelus](https://github.com/kmetelus)
