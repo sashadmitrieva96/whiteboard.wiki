@@ -100,3 +100,5 @@ Single line comments in whiteboard begin with a single hash `#`...
 ## If you are reading this: HELP
    I am stuck inside a whiteboard ##
 ```
+
+[return home...](https://github.com/sashadmitrieva96/whiteboard/wiki)
