@@ -1,3 +1,4 @@
+```
 WhiteBoard  {
 
   Program     =  Statement*
@@ -105,3 +106,4 @@ WhiteBoard  {
   idrest      =  letter | digit | "_"
 
 }
+```
