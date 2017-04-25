@@ -65,4 +65,4 @@ function howsLife(var myLife, var shoppingList) {
 die("Potato");
 }
 ```
-[return home...](https://github.com/sashadmitrieva96/whiteboard/wiki)
+[Return Home](https://github.com/sashadmitrieva96/whiteboard/wiki)
