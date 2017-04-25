@@ -3,7 +3,7 @@ Welcome to the whiteboard wiki!
 whiteboard is an easy-to-learn scripting language that compiles to Javascript, made with the intent of introducing programming syntax to first-time users. We recognized that accessibility of a language to people who are new to programming fundamentals is universally important. A lot of the functionality that we introduced naturally followed. Static typing would make for easier to debug errors, and easily-definable types allow the programmers more freedom. 
 ## Contents
 
-*[Grammar](https://github.com/sashadmitrieva96/whiteboard/wiki/The-Grammar)
+* [Grammar](https://github.com/sashadmitrieva96/whiteboard/wiki/The-Grammar)
 
 ## The Team
 * [Ryan Taus](https://github.com/RyTaus) 
